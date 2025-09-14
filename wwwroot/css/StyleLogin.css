@@ -1,0 +1,71 @@
+﻿body {
+    background-image: url('/images/login1.jpg');
+    background-size: cover;
+}
+
+.headline {
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: darkgray;
+}
+
+
+.login-container {
+    max-width: 350px;
+    margin: 80px auto;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 40px 30px;
+    justify-items: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+    .login-container h1 {
+        font-size: 25px;
+        margin-bottom: 30px;
+        color: darkslateblue;
+        text-align:center;
+    }
+
+.form-label {
+    font-weight: 300;
+    margin-bottom: 5px;
+    color: dimgray;
+}
+
+input.form-control {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 23px;
+    transition: border-color 0.3s ease;
+}
+
+    input.form-control:focus {
+        border-color: #3498db;
+        outline: none;
+    }
+
+.text-danger {
+    font-size: 0.875rem;
+}
+
+.logbtn {
+    background-color: lightcoral;
+    color: white;
+    border-radius: 20px;
+    min-width: 80px;
+    min-height: 28px;
+    border-style: none;
+    justify-content: center;
+    display: block;
+    margin: 0 auto; 
+    justify-content: center;
+}
+
+    .logbtn:hover {
+        background-color:plum;
+    }

@@ -1,0 +1,46 @@
+﻿@model WeatherApp.Models.WeatherForcast
+
+@{
+    ViewData["Title"] = "Weather Page";
+}
+
+<link rel="stylesheet" href="~/css/weather.css" asp-append-version="true" />
+
+<div class="container1">
+    <div class="text-center mb-4">
+        <h1 class="display-4">Weather Forecast Page</h1>
+    </div>
+
+    <h2>Check the Weather</h2>
+
+    <form class="form-inline mb-4" method="get" asp-action="Weather">
+        <label for="citySelect">City</label>
+        <select class="custom-select ml-2" id="citySelect" name="city">
+            <option selected disabled>Choose...</option>
+            <option value="Riyadh">Riyadh</option>
+            <option value="Jeddah">Jeddah</option>
+            <option value="Khobar">Khobar</option>
+        </select>
+        <button type="submit" class="weatherbtn">Submit</button>
+    </form>
+
+    @if (Model != null)
+    {
+        <div class="mt-4">
+            <p><strong>City:</strong> @Model.City</p>
+            <p><strong>Humidity:</strong> @Model.Humidity %</p>
+            <p><strong>Min Temp:</strong> @Model.TemperatureMin °C</p>
+            <p><strong>Max Temp:</strong> @Model.TemperatureMax °C</p>
+
+            <form method="post" asp-action="ViewWeatherInfo">
+                <input type="hidden" name="City" value="@Model.City" />
+                <input type="hidden" name="TemperatureMin" value="@Model.TemperatureMin" />
+                <input type="hidden" name="TemperatureMax" value="@Model.TemperatureMax" />
+                <input type="hidden" name="Humidity" value="@Model.Humidity" />
+                @* <button type="submit" class="btnsave">Save Result</button> *@
+            </form>
+        </div>
+    }
+
+    <a asp-controller="Home" asp-action="History" class="historybtn">History</a>
+</div>

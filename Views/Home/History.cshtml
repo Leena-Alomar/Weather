@@ -1,0 +1,40 @@
+﻿@model List<WeatherApp.Models.WeatherForcast>
+@{
+    ViewData["Title"] = "History Page";
+}
+<link rel="stylesheet" href="~/css/History.css" asp-append-version="true" />
+<h2 class="his">Weather History Page</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p>@ViewBag.Message</p>
+}
+else
+{
+    <table class="table1">
+        <thead>
+            <tr>
+                <th>City</th>
+                <th>Humidity </th>
+                <th>TemperatureMin </th>
+                <th>TemperatureMax </th>
+            </tr>
+
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.City</td>
+                    <td>@item.Humidity</td>
+                    <td>@item.TemperatureMin</td>
+                    <td>@item.TemperatureMax</td>
+                </tr>
+            }
+        </tbody>
+
+
+
+    </table>
+
+}

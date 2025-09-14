@@ -1,0 +1,67 @@
+﻿body {
+    background-image: url('/images/login1.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.his {
+    font-size: 35px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: darkslategray;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+    margin-top:30px;
+    text-align:center;
+}
+
+.hispar {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: dimgray;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+}
+.table1 {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: center;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: transparent; 
+    box-shadow: none;
+}
+
+    .table1 thead {
+        background-color: rgba(0, 0, 0, 0.3);
+        color: white;
+        font-weight: bold;
+        border-bottom: 2px solid #ccc;
+    }
+
+    .table1 th {
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        font-size: 15px;
+        font-weight: 500;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+    .table1 td {
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .table1 tbody tr:hover {
+        Background-color: rgba(0, 0, 0, 0.35);
+        transition: background-color 0.3s ease;
+    }
